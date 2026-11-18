@@ -32,7 +32,7 @@ public class RobotContainer {
     armButtonDown.whileTrue(arm.liftCommand(-0.1));
   }
   public Command getAutonomousCommand() {
-    return Command.noRequirements(Coroutine -> System.out.println("No autonomous command configured")).named("Autonomous Command");
+    return AutoFactory.autoCommand(drivetrain, arm);
   }
 
   //useless account
