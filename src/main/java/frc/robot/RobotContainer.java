@@ -18,6 +18,7 @@ public class RobotContainer {
   private final Command driveCommand = drivetrain.driveCommand(controller);
 
   private final Arm arm = new Arm();
+   
   private final Trigger armButtonUp = controller.rightTrigger();
   private final Trigger armButtonDown = controller.leftTrigger();
 
@@ -28,8 +29,8 @@ public class RobotContainer {
   }
 
   private void configureBindings() {
-    armButtonUp.whileTrue(arm.liftCommand(0.1));
-    armButtonDown.whileTrue(arm.liftCommand(-0.1));
+    armButtonUp.whileTrue(arm.liftCommand(1));
+    armButtonDown.whileTrue(arm.liftCommand(-1));
   }
   public Command getAutonomousCommand() {
     return AutoFactory.autoCommand(drivetrain, arm);

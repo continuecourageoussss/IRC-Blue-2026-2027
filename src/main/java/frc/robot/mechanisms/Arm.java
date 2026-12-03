@@ -10,9 +10,10 @@ import com.revrobotics.ResetMode;
 import com.revrobotics.spark.SparkMax;
 import com.revrobotics.spark.config.SparkMaxConfig;
 
+
 public class Arm implements Mechanism {
 
-   private final SparkMax armMotor = new SparkMax(3, MotorType.kBrushless);
+   private final SparkMax armMotor = new SparkMax(15, MotorType.kBrushless);
    private final SparkMaxConfig armMotorConfig = new SparkMaxConfig();
 
    public Arm() {

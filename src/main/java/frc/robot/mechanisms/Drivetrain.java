@@ -14,7 +14,7 @@ import edu.wpi.first.math.MathUtil;
 
 public class Drivetrain implements Mechanism {
     //Declare motor controllers
-    private final SparkMax leftMotor = new SparkMax(1, MotorType.kBrushless);
+    private final SparkMax leftMotor = new SparkMax(7, MotorType.kBrushless);
     private final SparkMax rightMotor = new SparkMax(2, MotorType.kBrushless);
     private final SparkMaxConfig leftMotorConfig = new SparkMaxConfig();
     private final SparkMaxConfig rightMotorConfig = new SparkMaxConfig();
